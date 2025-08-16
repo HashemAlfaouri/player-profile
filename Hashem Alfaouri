@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ملف اللاعب هاشم عمر الفاعوري</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f7f7f7;
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #1a73e8;
+            color: white;
+            padding: 25px 20px;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2em;
+        }
+        header p {
+            margin: 5px 0 0;
+            font-size: 1.2em;
+        }
+        .container {
+            max-width: 900px;
+            margin: 25px auto;
+            background-color: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.1);
+        }
+        .profile-pic {
+            display: block;
+            margin: 0 auto 20px;
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #1a73e8;
+        }
+        h2 {
+            color: #1a73e8;
+            margin-top: 0;
+        }
+        .stats, .social {
+            margin-top: 25px;
+        }
+        .stats div, .social a {
+            margin-bottom: 10px;
+            font-size: 1.1em;
+        }
+        .social a {
+            text-decoration: none;
+            color: #1a73e8;
+        }
+        footer {
+            text-align: center;
+            padding: 15px;
+            background-color: #ddd;
+            margin-top: 30px;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>هاشم عمر الفاعوري</h1>
+        <p>لاعب كرة قدم محترف | مركز ظهير أيسر/أيمن</p>
+    </header>
+
+    <div class="container">
+        <img src="https://via.placeholder.com/180" alt="صورة اللاعب" class="profile-pic">
+
+        <h2>نبذة عني</h2>
+        <p>مرحبًا، أنا هاشم عمر الفاعوري. ألعب في مركز ظهير أيسر أو أيمن، وأمثل نادي Reds Football Academy. أسعى دائمًا لتطوير مهاراتي والمساهمة في تحقيق الفوز لفريقي.</p>
+
+        <div class="stats">
+            <h2>الإحصاءات</h2>
+            <div>عدد المباريات: غير محدد</div>
+            <div>عدد الأهداف: غير محدد</div>
+            <div>عدد التمريرات الحاسمة: غير محدد</div>
+        </div>
+
+        <div class="social">
+            <h2>تابعني على وسائل التواصل</h2>
+            <a href="#" target="_blank">Instagram</a><br>
+            <a href="#" target="_blank">Twitter</a><br>
+            <a href="#" target="_blank">YouTube</a>
+        </div>
+    </div>
+
+    <footer>
+        جميع الحقوق محفوظة &copy; 2025 هاشم عمر الفاعوري
+    </footer>
+</body>
+</html>
